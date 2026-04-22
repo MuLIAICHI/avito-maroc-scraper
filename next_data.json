@@ -1,0 +1,439 @@
+{
+  "ad": {
+    "view": {
+      "adInfo": {
+        "id": "77275227",
+        "listId": "57807148",
+        "subject": "Seat Ibiza Diesel Manuelle 2016 Dédouané 2020",
+        "description": "Je mets en vente une Seat Ibiza Diesel 1.4 TDI / 3 cylindres modèle 2016 Dédouané 2020 Climatisé ABS ESP Jantes aluminium ./régulateur limiteur de vitesse .Start stop .V",
+        "price": {
+          "value": 140000,
+          "currency": "DH"
+        },
+        "monthlyPayment": {
+          "value": 2903,
+          "currency": "DH"
+        },
+        "oldPrice": {},
+        "listTime": "2026-04-21T21:14:01Z",
+        "location": {
+          "city": {
+            "id": "12",
+            "name": "Rabat",
+            "trackingValue": "rabat",
+            "slug": "Rabat",
+            "trackingName": "rabat"
+          },
+          "area": {},
+          "address": null
+        },
+        "type": {
+          "key": "s",
+          "label": "à vendre"
+        },
+        "category": {
+          "id": "2010",
+          "name": "Voitures d'occasion",
+          "trackingValue": "voitures_d_occasion",
+          "parent": {
+            "id": "2100",
+            "name": "Voitures",
+            "trackingValue": "voitures",
+            "parent": {
+              "id": "2000",
+              "name": "Avito Véhicules",
+              "slug": "véhicules"
+            },
+            "trackingName": "voitures",
+            "slug": "voitures"
+          },
+          "trackingName": "voitures_d_occasion",
+          "slug": "voitures_d_occasion-à_vendre",
+          "parentsNames": [
+            "Voitures",
+            "Voitures d'occasion"
+          ]
+        },
+        "vertical": "Voitures",
+        "seller": {
+          "id": "9918581",
+          "uuid": "A9918581",
+          "type": "private",
+          "regTime": 2026,
+          "name": "Amine",
+          "isEcommerce": false
+        },
+        "isImmoneuf": false,
+        "immoneufProjectId": null,
+        "isPhoneHidden": false,
+        "phone": "0645120239",
+        "isPhoneVerified": false,
+        "hasShipping": false,
+        "isSaved": false,
+        "isUrgent": false,
+        "isHotDeal": false,
+        "isCarChecked": false,
+        "isEligibleToExpertize": false,
+        "params": {
+          "primary": [
+            {
+              "key": "SELL",
+              "label": "Type",
+              "value": "Voitures d'occasion, à vendre"
+            },
+            {
+              "label": "Secteur"
+            },
+            {
+              "key": "brand",
+              "label": "Marque",
+              "value": "Seat",
+              "trackingValue": "seat",
+              "paramRawValue": "50"
+            },
+            {
+              "key": "model",
+              "label": "Modèle",
+              "value": "Ibiza",
+              "trackingValue": "ibiza",
+              "paramRawValue": "ibiza"
+            },
+            {
+              "key": "doors",
+              "label": "Nombre de portes",
+              "value": "5",
+              "trackingValue": "5",
+              "paramRawValue": "1"
+            },
+            {
+              "key": "v_origin",
+              "label": "Origine",
+              "value": "Dédouanée",
+              "trackingValue": "dédouanée",
+              "paramRawValue": "0"
+            },
+            {
+              "key": "first_owner",
+              "label": "Première main",
+              "value": "Oui",
+              "trackingValue": "oui",
+              "paramRawValue": "0"
+            },
+            {
+              "key": "pfiscale",
+              "label": "Puissance fiscale",
+              "value": "6 CV",
+              "trackingValue": "6_cv",
+              "paramRawValue": "3"
+            },
+            {
+              "key": "auto_condition",
+              "label": "État",
+              "value": "Très bon",
+              "trackingValue": "très_bon",
+              "paramRawValue": "1"
+            }
+          ],
+          "secondary": [
+            {
+              "key": "regdate",
+              "label": "Année-Modèle",
+              "value": "2016",
+              "trackingValue": "2016"
+            },
+            {
+              "key": "mileage_exact",
+              "label": "Kilométrage",
+              "value": 159000
+            },
+            {
+              "key": "bv",
+              "label": "Boite de vitesses",
+              "value": "Manuelle",
+              "trackingValue": "manuelle"
+            },
+            {
+              "key": "fuel",
+              "label": "Type de carburant",
+              "value": "Diesel",
+              "trackingValue": "diesel"
+            }
+          ],
+          "extra": [
+            {
+              "key": "car_abs",
+              "label": "ABS",
+              "value": "1"
+            },
+            {
+              "key": "car_airbags",
+              "label": "Airbags",
+              "value": "1"
+            },
+            {
+              "key": "cd_mp3_bt",
+              "label": "CD/MP3/Bluetooth",
+              "value": "1"
+            },
+            {
+              "key": "car_reverse_camera",
+              "label": "Caméra de recul",
+              "value": "1"
+            },
+            {
+              "key": "car_ac",
+              "label": "Climatisation",
+              "value": "1"
+            },
+            {
+              "key": "car_esp",
+              "label": "ESP",
+              "value": "1"
+            },
+            {
+              "key": "car_rims",
+              "label": "Jantes aluminium",
+              "value": "1"
+            },
+            {
+              "key": "car_speed_limiter",
+              "label": "Limiteur de vitesse",
+              "value": "1"
+            },
+            {
+              "key": "car_onboard_computer",
+              "label": "Ordinateur de bord",
+              "value": "1"
+            },
+            {
+              "key": "car_reverse_radar",
+              "label": "Radar de recul",
+              "value": "1"
+            },
+            {
+              "key": "car_cruise_control",
+              "label": "Régulateur de vitesse",
+              "value": "1"
+            },
+            {
+              "key": "car_navigation",
+              "label": "Système de navigation/GPS",
+              "value": "1"
+            },
+            {
+              "key": "car_central_locking",
+              "label": "Verrouillage centralisé à distance",
+              "value": "1"
+            },
+            {
+              "key": "car_electric_windows",
+              "label": "Vitres électriques",
+              "value": "1"
+            }
+          ]
+        },
+        "images": [
+          {
+            "paths": {
+              "standard": "https://content.avito.ma/classifieds/images/10147950727?t=images",
+              "fullHd": "https://content.avito.ma/classifieds/images/10147950727?t=full_hd",
+              "smallThumbnail": "https://content.avito.ma/classifieds/images/10147950727?t=card"
+            }
+          },
+          {
+            "paths": {
+              "standard": "https://content.avito.ma/classifieds/images/10147950751?t=images",
+              "fullHd": "https://content.avito.ma/classifieds/images/10147950751?t=full_hd",
+              "smallThumbnail": "https://content.avito.ma/classifieds/images/10147950751?t=card"
+            }
+          },
+          {
+            "paths": {
+              "standard": "https://content.avito.ma/classifieds/images/10147950834?t=images",
+              "fullHd": "https://content.avito.ma/classifieds/images/10147950834?t=full_hd",
+              "smallThumbnail": "https://content.avito.ma/classifieds/images/10147950834?t=card"
+            }
+          },
+          {
+            "paths": {
+              "standard": "https://content.avito.ma/classifieds/images/10147950861?t=images",
+              "fullHd": "https://content.avito.ma/classifieds/images/10147950861?t=full_hd",
+              "smallThumbnail": "https://content.avito.ma/classifieds/images/10147950861?t=card"
+            }
+          },
+          {
+            "paths": {
+              "standard": "https://content.avito.ma/classifieds/images/10147950873?t=images",
+              "fullHd": "https://content.avito.ma/classifieds/images/10147950873?t=full_hd",
+              "smallThumbnail": "https://content.avito.ma/classifieds/images/10147950873?t=card"
+            }
+          },
+          {
+            "paths": {
+              "standard": "https://content.avito.ma/classifieds/images/10147950906?t=images",
+              "fullHd": "https://content.avito.ma/classifieds/images/10147950906?t=full_hd",
+              "smallThumbnail": "https://content.avito.ma/classifieds/images/10147950906?t=card"
+            }
+          },
+          {
+            "paths": {
+              "standard": "https://content.avito.ma/classifieds/images/10147950936?t=images",
+              "fullHd": "https://content.avito.ma/classifieds/images/10147950936?t=full_hd",
+              "smallThumbnail": "https://content.avito.ma/classifieds/images/10147950936?t=card"
+            }
+          },
+          {
+            "paths": {
+              "standard": "https://content.avito.ma/classifieds/images/10147950970?t=images",
+              "fullHd": "https://content.avito.ma/classifieds/images/10147950970?t=full_hd",
+              "smallThumbnail": "https://content.avito.ma/classifieds/images/10147950970?t=card"
+            }
+          }
+        ],
+        "videos": [],
+        "friendlyUrl": {
+          "url": "https://www.avito.ma/fr/rabat/voitures_d_occasion/Seat_Ibiza_Diesel_Manuelle_2016_Dédouané_2020_57807148.htm"
+        },
+        "rentalBlockedDates": [],
+        "salesNoticeLink": null,
+        "discount": null
+      },
+      "alertOptions": {
+        "showAlert": false
+      },
+      "toastNotification": {},
+      "reportSubmissionStatus": "REPORT_SUBMISSION_UNSUBMITTED",
+      "hasStickySeller": false,
+      "isWidgetViewable": false,
+      "similarAds": null,
+      "recommendedAds": {
+        "adsIds": null,
+        "metadata": {
+          "transactionId": null,
+          "listName": null,
+          "queryParams": {
+            "itemId": null
+          }
+        }
+      },
+      "activeModal": null,
+      "navigationLinks": {
+        "list": null
+      },
+      "errorData": {
+        "image": null,
+        "title": null,
+        "description": null
+      },
+      "ncLeadFormSuccess": false,
+      "viewsCollectDone": false,
+      "searchQuery": {
+        "query": null,
+        "all": null
+      }
+    }
+  },
+  "avitoMag": {
+    "posts": []
+  },
+  "authentication": {
+    "isLoggedIn": false
+  },
+  "userProfile": {
+    "userId": null,
+    "name": null,
+    "email": null,
+    "type": null,
+    "role": null,
+    "phone": {
+      "number": null,
+      "isHidden": false
+    },
+    "location": {
+      "city": {
+        "id": null
+      }
+    },
+    "shopInfo": {
+      "allowedAccess": {
+        "adMaxImages": 20,
+        "adMaxVideos": 1,
+        "adUrgentAllowed": false,
+        "adHotdealAllowed": false,
+        "deliveryAllowed": true,
+        "statsPerAdAllowed": true,
+        "adsBulkDeleteAllowed": true,
+        "adsBoostedFilterAllowed": true,
+        "vasConfigureExecTimeAllowed": false,
+        "supportViaWhatsappAllowed": false
+      }
+    },
+    "notifParams": {},
+    "userNotifChannel": {},
+    "sellerInfo": {},
+    "registeredAt": null
+  },
+  "page": {
+    "app": {
+      "version": "1.51.0",
+      "name": "phoenix"
+    },
+    "loginWall": {
+      "withTabs": false
+    },
+    "env": {
+      "visitorId": "290103e1-4642-48e4-9ab8-854a31212362",
+      "gaSessionId": null
+    },
+    "tracking": {
+      "adId": null
+    },
+    "lang": "fr",
+    "isMobile": false,
+    "isTablet": false,
+    "isDesktop": true,
+    "page_type": "adview",
+    "breadcrumb": [
+      {
+        "label": "Accueil",
+        "href": "https://www.avito.ma"
+      },
+      {
+        "label": "Tout le Maroc",
+        "href": "https://www.avito.ma/fr/maroc"
+      },
+      {
+        "label": "Rabat",
+        "href": "https://www.avito.ma/fr/rabat"
+      },
+      {
+        "label": "Avito Véhicules",
+        "href": "https://www.avito.ma/fr/rabat/véhicules"
+      },
+      {
+        "label": "Voitures",
+        "href": "https://www.avito.ma/fr/rabat/voitures"
+      },
+      {
+        "label": "Voitures d'occasion",
+        "href": "https://www.avito.ma/fr/rabat/voitures_d_occasion-à_vendre"
+      },
+      {
+        "label": "Seat Ibiza Diesel Manuelle 2016 Dédouané 2020"
+      },
+      {
+        "label": "Seat Ibiza Diesel Manuelle 2016 Dédouané 2020"
+      }
+    ]
+  },
+  "ui": {
+    "loading": false,
+    "formLoading": false,
+    "toastMessage": null,
+    "alertMessage": null,
+    "modalInfo": null,
+    "pending": false,
+    "success": false,
+    "shouldScrollIntoView": false
+  }
+}
